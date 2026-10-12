@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empório do Lanche - Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HERO / CABEÇALHO COM ANIMAÇÃO -->
+    <header class="hero">
+        <div class="bg-burgers">
+            <span class="b-3d b1">🍔</span>
+            <span class="b-3d b2">🍔</span>
+            <span class="b-3d b3">🍔</span>
+            <span class="b-3d b4">🍔</span>
+            <span class="b-3d b5">🍔</span>
+        </div>
+
+        <div class="logo-container">
+            <h1 class="animated-logo" id="animatedLogo">
+                <div class="line">EMPÓRIO</div>
+                <div class="line">DO</div>
+                <div class="line">LANCHE</div>
+            </h1>
+            <p class="tagline"></p>
+        </div>
+
+        <!-- HORÁRIOS DE FUNCIONAMENTO -->
+        <div class="hours-card">
+            <i class="fa-regular fa-clock"></i>
+            <div>
+                <strong>Horário de Funcionamento</strong>
+                <p>Qua a Sex: 18h às 23h | Sáb e Dom: 17h às 23h</p>
+            </div>
+        </div>
+
+        <a href="#cardapio" class="btn-scroll">
+            Ver Cardápio <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- ÁREA DO CARDÁPIO -->
+    <main class="container" id="cardapio">
+        <h2 class="section-title">Cardápio</h2>
+
+        <!-- BARRAS DE FILTROS -->
+        <div class="categories">
+            <button class="cat-btn active" onclick="filterCategory('todos', this)">Todos</button>
+            <button class="cat-btn" onclick="filterCategory('hamburgueres', this)">Hambúrgueres</button>
+            <button class="cat-btn" onclick="filterCategory('cachorro-quente', this)">Cachorro-Quente</button>
+            <button class="cat-btn" onclick="filterCategory('trios', this)">Trios</button>
+            <button class="cat-btn" onclick="filterCategory('bebidas', this)">Bebidas</button>
+            
+           
+            >
+  
+        </div>
+
+        <!-- GRID DE PRODUTOS -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Inseridos dinamicamente pelo JavaScript -->
+        </div>
+    </main>
+
+    <!-- SACOLA FLUTUANTE (CANTO INFERIOR DIREITO) -->
+    <button class="cart-floating-btn" id="cartBtn" onclick="toggleCartModal()">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- MODAL / GAVETA DA SACOLA -->
+    <div class="cart-modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3><i class="fa-solid fa-basket-shopping"></i> Sua Sacola</h3>
+                <button class="close-btn" onclick="toggleCartModal()">&times;</button>
+            </div>
+
+            <div class="cart-body" id="cartItems">
+                <!-- Itens do carrinho aparecerão aqui -->
+            </div>
+
+            <div class="cart-footer">
+                <div class="total-box">
+                    <span>Total:</span>
+                    <strong id="cartTotal">R$ 0,00</strong>
+                </div>
+
+                <!-- TIPO DE CONSUMO (OBRIGATÓRIO) -->
+                <div class="form-group">
+                    <label>Tipo de Consumo *</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="tipoConsumo" value="Comer no Local">
+                            <span><i class="fa-solid fa-utensils"></i> Comer no Local</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="tipoConsumo" value="Levar para Viagem">
+                            <span><i class="fa-solid fa-bag-shopping"></i> Levar para Viagem</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- CAMPO DE OBSERVAÇÕES (OPCIONAL) -->
+                <div class="form-group">
+                    <label for="obsInput">Observações do Pedido (opcional)</label>
+                    <textarea id="obsInput" rows="2" placeholder="Ex: Tirar tomate, sem molho, carne bem passada..."></textarea>
+                </div>
+
+                <!-- NOME DO CLIENTE -->
+                <div class="form-group">
+                    <label for="nomeInput">Seu Nome *</label>
+                    <input type="text" id="nomeInput" placeholder="Digite seu nome completo">
+                </div>
+
+                <!-- FORMA DE PAGAMENTO -->
+                <div class="form-group">
+                    <label for="pagamentoSelect">Forma de Pagamento *</label>
+                    <select id="pagamentoSelect">
+                        <option value="Pix">Pix</option>
+                        <option value="Cartão de Crédito/Débito">Cartão (Débito/Crédito)</option>
+                        <option value="Dinheiro">Dinheiro</option>
+                    </select>
+                </div>
+
+                <!-- BOTÃO ENVIAR WHATSAPP -->
+                <button class="btn-whatsapp" onclick="enviarWhatsApp()">
+                    <i class="fa-brands fa-whatsapp"></i> Fazer Pedido no WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE ACRÉSCIMOS -->
+    <div class="cart-modal-overlay" id="extrasModal">
+        <div class="cart-modal extras-dialog">
+            <div class="cart-header">
+                <h3 id="extrasModalTitle">Adicionar Acréscimos</h3>
+                <button class="close-btn" onclick="closeExtrasModal()">&times;</button>
+            </div>
+            <div class="cart-body" id="extrasList">
+                <!-- Opções de acréscimos dinâmicas -->
+            </div>
+            <div class="cart-footer">
+                <button class="btn-confirm-extra" onclick="confirmAddWithExtras()">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
