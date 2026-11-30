@@ -1,33 +1,43 @@
 // BANCO DE DADOS DOS PRODUTOS
 const products = [
-    { id: 1, name: "X-Salada", category: "hamburgueres", price: 8.00, desc: "Hambúrguer 150g, queijo, presunto, alface e tomate.", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" },
-    { id: 2, name: "X-Bacon", category: "hamburgueres", price: 9.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, alface e tomate.", image: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" },
-    { id: 3, name: "X-Ovo", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, ovo, alface e tomate.", image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&q=80" },
-    { id: 4, name: "X-Tudo", category: "hamburgueres", price: 11.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, ovo, alface, tomate e molho de alho.", image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80" },
-    { id: 5, name: "X-Catupiry", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, milho, catupiry e batata palha.", image: "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=500&q=80" },
-    { id: 6, name: "X-Cheddar", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, milho, cheddar e batata palha.", image: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" },                    
-    { id: 7, name: "X-Tudão", category: "hamburgueres", price: 13.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, ovo, salsicha, milho, batata palha, alface e tomate.", image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" },
-    { id: 8, name: "X-Big Burguer", category: "hamburgueres", price: 12.00, desc: "Hambúrguer 150g, queijo, presunto, ovo, alface, tomate e molho de mostarda e mel.", image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&q=80" },
-    { id: 9, name: "X-Burguer Duplo", category: "hamburgueres", price: 12.00, desc: "2 Hambúrgueres 150g, 2 fatias de cheddar, cebola grelhada e molho barbecue.", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" },
-    { id: 10, name: "X-Especial", category: "hamburgueres", price: 14.00, desc: "Hambúrguer 150g, frango, queijo, presunto, ovo, bacon, alface, tomate e molho barbecue.", image: "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=500&q=80" },
-    { id: 11, name: "Filé de Frango", category: "hamburgueres", price: 13.00, desc: "Filé de frango, queijo, presunto, ovo, bacon, alface, tomate e molho de alho.", image: "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=500&q=80" },
-    { id: 12, name: "Filé de Carne", category: "hamburgueres", price: 16.00, desc: "Filé de carne, queijo, presunto, ovo, bacon, alface, tomate e mostarda e mel.", image: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" },
-    { id: 13, name: "01", category: "cachorro-quente", price: 8.00, desc: "Salsicha, queijo, presunto, milho e batata palha.", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=500&q=80" },
-    { id: 14, name: "02", category: "cachorro-quente", price: 9.00, desc: "Salsicha, queijo, presunto, milho, bacon, batata palha e molho de alho.", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=500&q=80" },
-    { id: 15, name: "03", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, bacon e batata palha.", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=500&q=80" },
-    { id: 16, name: "04", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, batata palha e catupiry.", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=500&q=80" },
-    { id: 17, name: "05", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, bacon, batata palha e molho de alho.", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=500&q=80" },
-    { id: 18, name: "06", category: "cachorro-quente", price: 12.00, desc: "Filé de carne picado, queijo, bacon, milho e molho mostarda e mel.", image: "https://static.expressodelivery.com.br/imagens/itens/5641.jpg" },
+
+    { id: 13, name: "01", category: "cachorro-quente", price: 8.00, desc: "Salsicha, queijo, presunto, milho e batata palha.", image: "imagens/dog-01.jpg" },
+    { id: 14, name: "02", category: "cachorro-quente", price: 9.00, desc: "Salsicha, queijo, presunto, milho, bacon, batata palha e molho de alho.", image: "imagens/dog-02.jpg" },
+    { id: 15, name: "03", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, bacon e batata palha.", image: "imagens/dog-03.jpg" },
+    { id: 16, name: "04", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, batata palha e catupiry.", image: "imagens/dog-04.jpg" },
+    { id: 17, name: "05", category: "cachorro-quente", price: 10.00, desc: "Filé de frango, queijo, presunto, milho, bacon, batata palha e molho de alho.", image: "imagens/dog-05.jpg" },
+    { id: 18, name: "06", category: "cachorro-quente", price: 12.00, desc: "Filé de carne picado, queijo, bacon, milho e molho mostarda e mel.", image: "imagens/dog-06.jpg" },
+    { id: 1, name: "X-Salada", category: "hamburgueres", price: 8.00, desc: "Hambúrguer 150g, queijo, presunto, alface e tomate.", image: "imagens/x-salada.jpg" },
+    { id: 2, name: "X-Bacon", category: "hamburgueres", price: 9.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, alface e tomate.", image: "img/x-bacon.jpg" },
+    { id: 3, name: "X-Ovo", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, ovo, alface e tomate.", image: "imagens/x-ovo.jpg" },
+    { id: 4, name: "X-Tudo", category: "hamburgueres", price: 11.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, ovo, alface, tomate e molho de alho.", image: "imagens/x-tudo.jpg" },
+    { id: 5, name: "X-Catupiry", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, milho, catupiry e batata palha.", image: "imagens/x-catupiry.jpg" },
+    { id: 6, name: "X-Cheddar", category: "hamburgueres", price: 10.00, desc: "Hambúrguer 150g, queijo, presunto, milho, cheddar e batata palha.", image: "imagens/x-cheddar.jpg" },                 
+    { id: 7, name: "X-Tudão", category: "hamburgueres", price: 13.00, desc: "Hambúrguer 150g, queijo, presunto, bacon, ovo, salsicha, milho, batata palha, alface e tomate.", image: "imagens/x-tudao.jpg" },
+    { id: 8, name: "X-Big Burguer", category: "hamburgueres", price: 12.00, desc: "Hambúrguer 150g, queijo, presunto, ovo, alface, tomate e molho de mostarda e mel.", image: "imagens/x-bigburguer.jpg" },
+    { id: 9, name: "X-Burguer Duplo", category: "hamburgueres", price: 12.00, desc: "2 Hambúrgueres 150g, 2 fatias de cheddar, cebola grelhada e molho barbecue.", image: "img/xutodao.png" },
+    { id: 10, name: "X-Especial", category: "hamburgueres", price: 14.00, desc: "Hambúrguer 150g, frango, queijo, presunto, ovo, bacon, alface, tomate e molho barbecue.", image: "imagens/x-especial.jpg" },
+    { id: 11, name: "Filé de Frango", category: "hamburgueres", price: 13.00, desc: "Filé de frango, queijo, presunto, ovo, bacon, alface, tomate e molho de alho.", image: "imagens/file-frango.jpg" },
+    { id: 12, name: "Filé de Carne", category: "hamburgueres", price: 16.00, desc: "Filé de carne, queijo, presunto, ovo, bacon, alface, tomate e mostarda e mel.", image: "imagens/file-carne.jpg" },
     { id: 19, name: "Coca-Cola Lata 350ml", category: "bebidas", price: 6.00, desc: "Gelada.", image: "https://static.expressodelivery.com.br/imagens/itens/5639.jpg" },
-    { id: 20, name: "Guaraná Antarctica 2L", category: "bebidas", price: 12.00, desc: "Gelado.", image: "https://static.expressodelivery.com.br/imagens/itens/5640.jpg" }
+    { id: 20, name: "Guaraná Antarctica 2L", category: "bebidas", price: 12.00, desc: "Gelado.", image: "img/guarana.jpg" },
+    { id: 21, name: "Trio 01", category: "trios", price: 16.00, desc: "Hamburguer numero 10, uma batata fita pequena e um refrigerante de 200 ml.", image: "img/" },
+    { id: 22, name: "Trio 02", category: "trios", price: 17.00, desc: "Hamburguer numero 17, uma batata fita pequena e um refrigerante de 200 ml.", image: "img/" },
+    { id: 23, name: "Trio 03", category: "trios", price: 14.00, desc: "Cachorro Quente numero 01, uma batata fita pequena e um refrigerante de 200 ml.", image: "img/" },
+    { id: 24, name: "Trio 01", category: "trios", price: 20.00, desc: "Hamburguer numero 13, uma batata fita pequena e um refrigerante de 200 ml.", image: "img/" }
+  
 ];
 
+
+
 const availableExtras = [
-    { id: "ex1", name: "+ Bacon Crocante", price: 4.50 },
-    { id: "ex2", name: "+ Queijo Cheddar Extra", price: 3.50 },
-    { id: "ex3", name: "+ Maionese Verde", price: 2.50 },
+    { id: "ex1", name: "+ Bacon", price: 3.50 },
+    { id: "ex2", name: "+ Queijo Cheddar Extra", price: 3.00 },
+    { id: "ex3", name: "+ Filé de Frango", price: 4.50 },
     { id: "ex4", name: "+ Salsicha Extra", price: 3.00 },
-    { id: "ex5", name: "+ Hambúrguer 150g Extra", price: 7.00 }
+    { id: "ex5", name: "+ Hambúrguer Extra", price: 4.00 },
+    { id: "ex6", name: "+ Catupiry", price: 3.00 },
+    { id: "ex7", name: "+ Filé de Carne", price: 5.00 }
 ];
 
 let cart = [];
@@ -53,9 +63,11 @@ document.addEventListener("DOMContentLoaded", () => {
     renderProducts('todos');
 });
 
-// RENDERIZAR PRODUTOS
+// RENDERIZAR PRODUTOS NA TELA (CORRIGIDO PARA USAR productsGrid)
 function renderProducts(category) {
     const grid = document.getElementById('productsGrid');
+    if (!grid) return;
+
     grid.innerHTML = '';
 
     const filtered = category === 'todos' 
@@ -70,7 +82,7 @@ function renderProducts(category) {
 
         card.innerHTML = `
             <div>
-                <div class="product-img">${p.icon}</div>
+                <div class="product-img"><img src="${p.image}" alt="${p.name}"></div>
                 <div class="product-title">${p.name}</div>
                 <div class="product-desc">${p.desc}</div>
             </div>
@@ -227,7 +239,7 @@ function enviarWhatsApp() {
         mensagem += `• ${item.name} (R$ ${item.price.toFixed(2).replace('.', ',')})\n`;
         if (item.extras && item.extras.length > 0) {
             item.extras.forEach(ex => {
-                mensagem += `  Adicional  ${ex.name}\n`;
+                mensagem += `   Adicional ${ex.name}\n`;
             });
         }
     });
