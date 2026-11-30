@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -27,8 +26,6 @@
                 <div class="line">DO</div>
                 <div class="line">LANCHE</div>
             </h1>
-            <p class="tagline"></p>
-        </div>
 
         <!-- HORÁRIOS DE FUNCIONAMENTO -->
         <div class="hours-card">
@@ -39,26 +36,34 @@
             </div>
         </div>
 
-        <a href="#cardapio" class="btn-scroll">
-            Ver Cardápio <i class="fa-solid fa-chevron-down"></i>
-        </a>
+        <!-- FAIXA DE PROMOÇÃO DO DIA ANIMADA -->
+        <div class="promo-banner">
+            <i class="fa-solid fa-fire"></i>
+            <span class="promo-text">🔥 PROMOÇÃO DO DIA: X-Tudo + Coca-Cola 350ml por apenas R$ 15,00! Aproveite! 🔥</span>
+        </div>
+
+        <!-- BOTÃO VER CARDÁPIO LOGO ABAIXO DA PROMOÇÃO -->
+        <div>
+            <a href="#cardapio" class="btn-scroll">
+                Ver Cardápio <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
     </header>
 
     <!-- ÁREA DO CARDÁPIO -->
     <main class="container" id="cardapio">
-        <h2 class="section-title">Cardápio</h2>
+        <h2 class="section-title">Menu</h2>
 
         <!-- BARRAS DE FILTROS -->
         <div class="categories">
             <button class="cat-btn active" onclick="filterCategory('todos', this)">Todos</button>
-            <button class="cat-btn" onclick="filterCategory('hamburgueres', this)">Hambúrgueres</button>
             <button class="cat-btn" onclick="filterCategory('cachorro-quente', this)">Cachorro-Quente</button>
+            <button class="cat-btn" onclick="filterCategory('hamburgueres', this)">Hambúrgueres</button>
             <button class="cat-btn" onclick="filterCategory('trios', this)">Trios</button>
+            <button class="cat-btn" onclick="filterCategory('Porções', this)">Porções de batata frita</button>
             <button class="cat-btn" onclick="filterCategory('bebidas', this)">Bebidas</button>
-            
+
            
-            >
-  
         </div>
 
         <!-- GRID DE PRODUTOS -->
@@ -155,10 +160,3 @@
     <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
